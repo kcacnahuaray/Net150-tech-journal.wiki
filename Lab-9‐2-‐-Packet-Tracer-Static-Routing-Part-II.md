@@ -1,0 +1,1 @@
+Static Routing: simply, static routing is the use of having a PC detect another PC on a different LAN through the routers. Giving the information about the PC to the opposite router using first the network ID, the subnet, then the LAN gateway
